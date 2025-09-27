@@ -10,6 +10,10 @@ import Partner from './components/Partner'
 import Contact from './components/Contact'
 import Login from './pages/Login'
 import { FilterProvider } from './context/FilterContext'
+import Sidebar from './Components/Sidebar'
+import Top from './Components/Top'
+import FindUtility from './Components/FindUtility'
+import AvailableVendors from './Components/AvailableVendors'
 
 function App() {
   return (
@@ -22,7 +26,20 @@ function App() {
               <Route path="/" element={<Home />} />
               <Route path="/Home" element={<Home />} />
               <Route path="/about" element={<About />} />
-              <Route path="/dashboard" element={<Dashboard />} />
+              <Route path="/dashboard" element={
+                <div className="flex overflow-hidden">
+                  {/* Sidebar */}
+                  <div className="w-64 h-screen">
+                    <Sidebar />
+                  </div>
+                  {/* Main content area */}
+                  <div className="flex-1 p-6 overflow-scroll h-screen">
+                    <Top />
+                    <FindUtility />
+                    <AvailableVendors />
+                  </div>
+                </div>
+              } />
               <Route path="/ProductInfo" element={<ProductInfo />} />
               <Route path="/Usage" element={<Usage />} />
               <Route path="/Partner" element={<Partner />} />
