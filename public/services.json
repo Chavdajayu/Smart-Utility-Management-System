@@ -1,0 +1,18 @@
+[
+  { "id": 1, "name": "Plumbing" },
+  { "id": 2, "name": "Electrical Repair" },
+  { "id": 3, "name": "Waste Management" },
+  { "id": 4, "name": "Carpentry" },
+  { "id": 5, "name": "Gas" },
+  { "id": 6, "name": "Water" },
+  { "id": 7, "name": "Electrical" },
+  { "id": 8, "name": "Cleaning" },
+  { "id": 9, "name": "HVAC" },
+  { "id": 10, "name": "Roofing" },
+  { "id": 11, "name": "Painting" },
+  { "id": 12, "name": "Landscaping" },
+  { "id": 13, "name": "Maintenance" },
+  { "id": 14, "name": "Gardening" },
+  { "id": 15, "name": "Pet sitting" },
+  { "id": 16, "name": "Housekeeping" }
+]
